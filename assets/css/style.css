@@ -1,0 +1,153 @@
+:root {
+  --primary-red: #e60000;
+  --dark-bg: #0a0a0a;
+  --card-bg: #1a1a1a;
+  --text-white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: var(--dark-bg);
+  color: var(--text-white);
+  line-height: 1.6;
+}
+
+.logo {
+  display: flex;
+}
+
+.container_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.nav-menu ul {
+  display: flex;
+  list-style: none;
+  margin-right: 20px;
+}
+.nav-menu ul li a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.hero_img img {
+  width: 100%;
+  height: 900px;
+  overflow: hidden;
+  position: relative;
+}
+
+.text {
+  color: #ffffff;
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.title1 {
+  font-size: 100px;
+}
+
+.btn {
+  background-color: var(--primary-red);
+  color: white;
+  padding: 12px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.events-section {
+  padding: 50px 5%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+th {
+  background-color: #222;
+  color: var(--primary-red);
+}
+
+.btn-buy {
+  background: var(--primary-red);
+  border: none;
+  color: white;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.img-about {
+  width: 20%;
+  padding: 1%;
+}
+
+.titlemu {
+  text-align: center;
+}
+
+cat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background-color: #1c1c1c;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #ff9800;
+  transition: 0.3s;
+  flex: 1 1 300px;
+  max-width: 350px;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 0px 15px rgba(255, 152, 0, 0.4);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.grid-variant {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.grid-variant .card:first-child {
+  grid-column: span 2;
+}
+
+/*# sourceMappingURL=style.css.map */
